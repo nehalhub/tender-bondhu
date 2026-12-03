@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>টেন্ডার বন্ধু — সরকারি টেন্ডার সহজ বাংলায়</title>
+<meta name="description" content="বাংলাদেশের সরকারি টেন্ডার জেলা ও কাজের ধরন অনুযায়ী, সহজ বাংলায়। ছোট ঠিকাদারদের জন্য বিনামূল্যে।">
+<meta name="theme-color" content="#0f6b58" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1715" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="light dark">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#cards">টেন্ডারের তালিকায় যান</a>
+<header class="top">
+  <a class="brand" href="./" aria-label="টেন্ডার বন্ধু — শুরুর পাতা">
+    <img src="icon.svg" alt="" width="40" height="40">
+    <span><b>টেন্ডার বন্ধু</b><small id="updated">তথ্য আসছে…</small></span>
+  </a>
+  <form class="search" role="search" id="searchForm">
+    <label for="q" class="vh">টেন্ডার খুঁজুন</label>
+    <input id="q" type="search" placeholder="কী খুঁজছেন? যেমন: সড়ক, লিফট, কম্পিউটার" enterkeyhint="search" autocomplete="off">
+  </form>
+</header>
+<div id="sample" class="sample" role="status" hidden><b>নমুনা তথ্য</b> — এগুলো পরীক্ষার জন্য বানানো টেন্ডার, আসল নয়।</div>
+
+<main class="layout">
+  <aside id="filters" class="filters" aria-label="ফিল্টার">
+    <div class="drawer-head">
+      <h2>ফিল্টার</h2>
+      <button type="button" id="closeF" class="icon-btn" aria-label="ফিল্টার বন্ধ করুন">✕</button>
+    </div>
+    <div id="facets" class="facets"></div>
+    <div class="drawer-foot"><button type="button" id="showRes" class="btn primary block">ফলাফল দেখুন</button></div>
+  </aside>
+
+  <section id="list" class="list" aria-labelledby="count">
+    <div class="list-head">
+      <button type="button" id="openF" class="filter-btn" aria-controls="filters" aria-expanded="false">ফিল্টার</button>
+      <h1 id="count" aria-live="polite">টেন্ডার আসছে…</h1>
+      <label class="sort"><span>সাজান:</span>
+        <select id="sort">
+          <option value="soon">আগে শেষ হবে</option>
+          <option value="new">নতুন আগে</option>
+          <option value="sec">জামানত কম আগে</option>
+        </select>
+      </label>
+    </div>
+    <div id="chips" class="chips"></div>
+    <div id="cards" class="cards" tabindex="-1"><p class="loading">লোড হচ্ছে…</p></div>
+  </section>
+
+  <aside id="detail" class="detail" aria-label="টেন্ডারের বিস্তারিত" tabindex="-1"></aside>
+</main>
+
+<footer class="foot">
+  <p>সরকারি তথ্যের উৎস: <a href="https://www.bppa.gov.bd" rel="noopener">bppa.gov.bd</a> · এটি সরকারি সাইট নয়</p>
+  <p>টেন্ডার বন্ধু বিনামূল্যে। দরপত্র জমার আগে সবসময় ই-জিপিতে মূল টেন্ডার পড়ুন।</p>
+</footer>
+</body>
+</html>
