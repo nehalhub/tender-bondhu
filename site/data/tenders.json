@@ -1,7 +1,7 @@
 {
  "sample": false,
  "source": "bppa.gov.bd",
- "updated": "2026-12-05T07:14",
+ "updated": "2026-12-06T07:01",
  "tenders": [
   {
    "detail_path": "/advertisement-works/details-99067.html",
@@ -4328,7 +4328,7 @@
    "method_bn": "এক ধাপ, দুই খামের দরপত্র",
    "scope": "NCT",
    "closing_ts": "2026-12-05T12:00:00+06:00",
-   "status": "open"
+   "status": "closed"
   },
   {
    "detail_path": "/advertisement-goods/details-98973.html",
